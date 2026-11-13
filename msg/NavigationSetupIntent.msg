@@ -15,3 +15,6 @@ uint8 operation
 string map_name
 string waypoint_name
 int32 tag_id
+
+# Show RViz when launching mapping or localization.
+bool mapping_rviz true
