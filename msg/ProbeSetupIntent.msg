@@ -43,6 +43,8 @@ float64 aligned_preapproach_distance_m
 
 float64 position_tolerance_m 0.01
 bool precision_mode false
+# Explicit pose capture only: omit the live camera-distance check on alignment approval.
+bool allow_unmeasured_alignment false
 
 uint8 OPERATION_APPROVE_CUSTOM_PROBE=24
 bool fully_custom false
