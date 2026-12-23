@@ -36,7 +36,6 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/TagElementArray.msg"
   "msg/CommandRecordControl.msg"
   "msg/StringArray.msg"
-  "msg/LiveInspectionObjectState.msg"
   "msg/MicroRosAgentState.msg"
   "msg/SensorChannel.msg"
   "msg/SensorHeadGeometry.msg"
