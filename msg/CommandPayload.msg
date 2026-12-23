@@ -42,3 +42,6 @@ uint32 retries
 
 # Bypass environmental occupancy for this motion; other collision guards remain active.
 bool ignore_environment_collisions false
+
+# Show RViz when launching mapping or localization.
+bool mapping_rviz true

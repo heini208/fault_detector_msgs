@@ -5,6 +5,10 @@ uint8 STATE_FAILED=3
 uint8 STATE_QUEUED=4
 uint8 STATE_RUNNING=5
 uint8 STATE_CANCELLED=6
+uint8 STATE_UNKNOWN=7
+uint8 STATE_STOP_REQUESTED=8
+uint8 STATE_STOP_CONFIRMED=9
+uint8 STATE_STOP_UNCONFIRMED=10
 
 uint8 REFINEMENT_STAGE_NONE=0
 uint8 REFINEMENT_STAGE_SAFE_APPROACH=1
@@ -19,6 +23,8 @@ uint8 MOTION_ORIENTED=4
 
 std_msgs/Header header
 string request_id
+string execution_instance_id
+uint64 status_sequence
 string client_id
 string context_id
 uint32 revision

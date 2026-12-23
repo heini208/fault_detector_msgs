@@ -10,8 +10,12 @@ uint8 OPERATION_ADD_CURRENT_WAYPOINT=8
 uint8 OPERATION_ADD_VISIBLE_TAG_LANDMARK=9
 uint8 OPERATION_DELETE_WAYPOINT=10
 uint8 OPERATION_DELETE_LANDMARK=11
+uint8 OPERATION_SET_MAPPING_VISUALIZATION=12
 
 uint8 operation
 string map_name
 string waypoint_name
 int32 tag_id
+
+# Show RViz when launching mapping or localization.
+bool mapping_rviz true

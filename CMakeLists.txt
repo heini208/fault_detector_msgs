@@ -23,6 +23,7 @@ find_package(rosidl_default_generators REQUIRED)
 rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/CommandPayload.msg"
   "msg/CommandStatus.msg"
+  "msg/SoftwareStopState.msg"
   "msg/CommandRequest.msg"
   "msg/OperationalIntent.msg"
   "msg/ApplicationCommandState.msg"
@@ -35,7 +36,6 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/TagElementArray.msg"
   "msg/CommandRecordControl.msg"
   "msg/StringArray.msg"
-  "msg/LiveInspectionObjectState.msg"
   "msg/MicroRosAgentState.msg"
   "msg/SensorChannel.msg"
   "msg/SensorHeadGeometry.msg"
@@ -52,6 +52,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "srv/DeleteSensor.srv"
   "srv/CancelOperation.srv"
   "srv/EmergencyStop.srv"
+  "srv/ResetSoftwareStop.srv"
+  "srv/GetCommandStatus.srv"
   "srv/CloseSetup.srv"
   "srv/ExecuteProbeSetup.srv"
   "srv/GetProbeReferencePreview.srv"
@@ -63,8 +65,6 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "action/ExecuteOperation.action"
   "action/ExecuteNavigationSetup.action"
   "action/ExecuteProbeSetupMotion.action"
-  "action/ExecuteProbeSurfaceVerification.action"
-  "action/MoveCloseToSurface.action"
   "action/FinalizeProbeRefinement.action"
   "action/CaptureProbeReferenceViews.action"
   DEPENDENCIES action_msgs builtin_interfaces geometry_msgs sensor_msgs std_msgs
